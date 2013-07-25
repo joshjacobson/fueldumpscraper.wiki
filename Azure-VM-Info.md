@@ -1,9 +1,9 @@
 **All Instances are Small 750mb Ubuntu**
 
-|Name|User|Password|ssh|
+| Name | User | Password | ssh |
 |--|--|---|
-|`baystate`|`fueldump`|`Backbone.js`|`bu.cloudapp.net:22`|
-|`commave`|`fueldump`|`Backbone.js`|`bu.cloudapp.net:54916`|
+| `baystate` | `fueldump` | `Backbone.js` | `bu.cloudapp.net:22` |
+| `commave` | `fueldump` | `Backbone.js` | `bu.cloudapp.net:54916` |
 
 Azure Storage Account info
 
