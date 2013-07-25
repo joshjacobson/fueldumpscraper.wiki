@@ -1,6 +1,7 @@
 **All Instances are Small 750mb Ubuntu**
 
 |Name|User|Password|ssh|
+|--|--|---|
 |`baystate`|`fueldump`|`Backbone.js`|`bu.cloudapp.net:22`|
 |`commave`|`fueldump`|`Backbone.js`|`bu.cloudapp.net:54916`|
 
