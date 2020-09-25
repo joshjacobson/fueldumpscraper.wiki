@@ -3,22 +3,20 @@
 vmname: **baystate**
 
 - username: `fueldump`
-- password: `Backbone.js`
+- password: redacted
 - ssh:`bu.cloudapp.net:22`
 
 vmname: **commave**
 
 - Username: `fueldump`
-- Password: `Backbone.js`
+- Password: redacted
 - ssh: `bu.cloudapp.net:54916` 
 
 Azure Storage Account info
 
 Name:`portalvhdsymx08kpgjvfqp`
-Key:`DHrIV89zPbHIGWv5Yi9npA687KJv+aMHkypzd0PMDD5EuTvHEZP7XbRsD1g2g7m8TTxzQGwtA6h1+cecOR8CPA==`
-
-https://docs.google.com/spreadsheet/ccc?key=0Al5dSRnHYPFHdG1yNFQxU19heElEQThvSWhuU0JzTHc&usp=sharing
+Key: redacted
 
 **Notes** Currently all instances are micro instance and they both have the same IP address. 
 With Azure VMS are tied to cloud services.... and so the IPs/URLS are bound to those cloudservices... 
-If different IPs/ world regions are prefered then let me know
+If different IPs/ world regions are preferred then let me know
